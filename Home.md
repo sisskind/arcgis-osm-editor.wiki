@@ -14,7 +14,7 @@ To get other versions, download the .zip file from the corresponding ArcGIS Onli
 * [http://www.arcgis.com/home/item.html?id=75716d933f1c40a784243198e0dc11a1 10.3.x - ArcGIS Editor for OpenStreetMap, 10.3.x]
 * [http://www.arcgis.com/home/item.html?id=16970017f81349548d0a9eead0ebba39 10.2.1 or 10.2.2 - ArcGIS Editor for OpenStreetMap, 10.2.x] 
 
-_**Note:** We no longer have an installer for 10.2.0, as significant changes were made to the OSM Toolbox at our 10.2.1 release. _
+**Note:** _We no longer have an installer for 10.2.0, as significant changes were made to the OSM Toolbox at our 10.2.1 release. _
 * [http://www.arcgis.com/home/item.html?id=6a2a3c3cece749558393d4e80241ef51 10.1 - ArcGIS Editor for OpenStreetMap, 10.1]
 * [http://www.arcgis.com/home/item.html?id=620e5a4c4e3d4125aed3f66110870257 10.0 - ArcGIS Editor for OpenStreetMap, 10.0]
 
