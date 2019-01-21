@@ -1,7 +1,7 @@
 ## How to Use the ArcGIS Editor for OSM Toolset
 See the [[Documentation]] topic for the installation, specific workflows, and customizations available.
 
-## ArcGIS Editor for OSM## 
+## ArcGIS Editor for OSM
 Updated version of the ArcGIS Editor for OSM Desktop **10.6** is now available. Important - please see [[Release Notes]] for key updates included, especially if you've used this tool in the past as there changes to how it works.
 
 Download/installer for **10.6** is available from:
