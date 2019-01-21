@@ -1,0 +1,16 @@
+== How-To for the Desktop Tools==
+* [[Download Data from OSM]]
+* [[Edit OSM Data and Upload to OSM]]
+* [[Resolve Conflicting Edits when Uploading]]
+* [[Contribute an Existing Dataset to OSM|Contribute Your Dataset to OSM]]
+* [[Create a Network Dataset from OSM Data]]
+* [[Use Walking Papers in ArcGIS]]
+===Customization for the Desktop Tools===
+* [[Extracting Specific Tags]]
+* [[Create Custom Models]]
+* [[Change the Data Model]]
+* [[Change OSM Editing Options]]
+==More Details about the Tools==
+* [[Tools]]
+==How to Contribute==
+* [[Contribute]]

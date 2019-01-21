@@ -1,0 +1,37 @@
+[http://walking-papers.org Walking Papers©] allow you to print maps, draw on them, and then scan them for editing to help OpenStreetMap improve its coverage. Walking Papers© is a product of Stamen Design's [http://mike.teczno.com Michal Migurski].
+
+This workflow will tell you how to acquire, install, and use a script that allows you to use a Walking Papers scan in ArcMap.  The script is called ArcGIS Walking Papers Requester.
+
+== Prerequisites ==
+* Before you can use the workflow described here, verify that you've installed the ArcGIS Editor for OpenStreetMap Desktop Component.
+* This workflow also assumes that you have [http://walking-papers.org acquired a Walking Papers image] and have submitted it back to Walking Papers as a [http://walking-papers.org/upload.php scan].
+
+== Installation of ArcGIS Walking Papers Requester ==
+# Download the ArcGIS Walking Papers Requester tool for your ArcGIS Desktop version.  For version 10.0, download it from here: [http://www.codeplex.com/Download?ProjectName=esriosmeditor&DownloadId=365877 ArcGIS Walking Papers Requester 10.0]. For version 10.1, download from ArcGIS Online, here: [http://www.arcgis.com/home/item.html?id=c6f4d41f611c4fbd9b6e228139189ef3 ArcGIS Walking Papers Requester 10.1]. Once downloaded, unzip the file to a directory local to your ArcGIS Desktop installation.
+# Confirm that the following exist in the unzipped file:
+** OSM Tools.tbx - Toolbox
+** RequestScan.py - python script
+** template.xml - metadata for the script
+** README.txt - file with credits and license information.
+
+== Workflow - Two Parts ==
+=== Part I - Load the Walking Papers into ArcMap ===
+First, you will load the Walking Papers scan into ArcMap. Follow the steps below.
+# Open the [http://walking-papers.org Walking Papers©] website and navigate the page hosting your scan (see Prerequisites on this page if you haven't loaded in a scan). You'll need the ID of the scan when you run the ArcGIS Walking Papers Requester script.
+# Open a new document in ArcMap.
+# Create a folder connection to the directory where you unzipped the ArcGIS Walking Papers Requester.
+# In that directory, expand the 'OSM Tools' toolbox, and double-click the '''Request Walking Papers Scan''' script. The 'Request Walking Papers Scan' dialog box appears.
+# In the first field called '''Walking Papers Scan ID''', enter the ID of your Walking Papers scan from the Walking Papers website. A scan ID will have an alphanumeric format, similar to this example: ''2b6r8z7x''. Note, you do not have to put in the URL to the ID, just the alphanumeric string itself.
+# In the second field called '''Output workspace folder''', enter the directory where you would like the tool to store the data cache representing the Walking Papers scan. It can be an existing folder, or you can create a new one.
+# Click OK. After a few moments, your scan will be loaded as a raster graphic into ArcMap.
+=== Part II - Download OSM Feature Data, Edit, and Upload ===
+Now, you will use the ArcGIS Editor for OSM tools to download vector data from OpenStreetMap, edit it, and upload the changes to OpenStreetMap.
+# Open the OpenStreetMap Toolbox that was installed with the ArcGIS Editor for OSM Desktop Component installation.
+# Double-click on the '''Download, Extract and Symbolize OSM Data''' tool. Fill out the fields in the dialog - for 'Extent of data download' you can select the extent to be the same as the Walking Papers scan that is loaded in your Map document. After filling out the fields, click OK to run the tool. If you want more information about the 'Download, Extract and Symbolize OSM Data' tool, click [here|Tools#Download and Symbolize OSM Data]. 
+# When the 'Download, Extract and Symbolize OSM Data' tool completes, you will have point, line, and polygon features loaded into the map document over the Walking Papers scan. Use any ArcGIS Editing tools you want to make edits corresponding to your Walking Paper scan to the feature classes. For more information on editing in ArcGIS, see [url:the ArcGIS Desktop Editing Tools documentation|http://help.arcgis.com/en/arcgisdesktop/10.0/help/index.html#/What''is''editing/001t00000001000000].
+# When you have finished editing, save your edits and stop editing.
+# Use the '''Upload OSM Data''' tool to upload the changes you made in the feature classes per your Walking Paper Scan to OpenStreetMap. If you want more information about the 'Upload OSM Data' tool, click [http://github.com/Esri/arcgis-osm-editor/wiki/Tools#wiki-Upload_OSM_Data here].
+
+After uploading your edits, you should be able to see them in OpenStreetMap (login with your username/password, and click the 'my edits' link within the hour. Note that you may not see them in the OpenStreetMap tiles right away; the tiles are generated on a different schedule.
+----
+Back to [[Documentation]]

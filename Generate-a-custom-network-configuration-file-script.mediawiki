@@ -1,0 +1,14 @@
+'''This is an optional configuration.'''
+To generate a custom network configuration file, you can use a script that comes with the OpenStreetMap toolbox. This is advanced functionality, as you will likely have to update the output configuration file aftewards to adjust it to your needs. Follow the steps below:
+#Launch ArcMap as an Administrator user.
+#In the ArcMap toolbox view, create a new toolbox.
+#Add a new script to the toolbox by right clicking on your new toolbox, and select "Add", then "Script".
+#Browse to the \\Program Files\ArcGIS\Desktop10.1\ArcToolbox\Toolboxes location and add the "XMLfromNDS.py" script.
+#Right click on the XMLfromNDS.py script in your new toolbox, and select "Properties".
+#In the Script Properties view, click on the "Parameters" tab. In that tab, add two parameters:  ''"Input_NDS"'' and ''"Output_file"''. Make sure that the 'Data Type' of the ''"Input_NDS"'' is "Network Dataset" and the Type of the ''"Output_file"'' is "File", as shown below. Click OK. [[images/network_script.png]]
+#Now you will need to run the script on an existing network dataset. Double-click the script in your toolbox to launch the interface.
+#In the ''"Input_NDS"'' field, browse to an existing network dataset.  You can also create a network dataset using the [http://resources.arcgis.com/en/help/main/10.1/index.html#/Creating_a_network_dataset/00470000000w000000 ArcGIS Create Network Dataset tools], and use the resulting file here. Note, the difference between the ArcGIS Create Network Dataset tool and the Create OSM Network Dataset tool is that the  Create OSM Network Dataset tool can be run on an OSM feature dataset, 
+#In the ''"Output_file"'' field, browse to the location where you'd like to save the output file, and name the output configuration file with a file extension of '.xml'.
+#Run the script. The result of the script should be an XML file you can adjust and then use as the Network Configuration File for the Create OSM Network Dataset tool.
+----
+Back to [[Create a Network Dataset from OSM Data]]
